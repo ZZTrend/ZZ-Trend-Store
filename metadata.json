@@ -1,0 +1,6 @@
+{
+  "name": "ZZ Trend",
+  "description": "ZZ Trend — müasir geyim, çanta, ayaqqabı və aksesuarlar üçün mobil-öncüllü onlayn vitrin və sifariş tətbiqi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
